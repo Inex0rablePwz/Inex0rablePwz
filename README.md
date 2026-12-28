@@ -37,16 +37,19 @@
 
 ## 🚀 Проекты / Projects
 
-**Открытые / Public**
-
 - [**baidi240-lcd-linux**](https://github.com/Inex0rablePwz/baidi240-lcd-linux) — Linux-демон для LCD-экрана СЖО: живая температура CPU, USB-HID, systemd. *(Python)*
-- [**PolyStrata**](https://github.com/Inex0rablePwz/PolyStrata) — запуск крупных ИИ-моделей на собственном ПК. *(C++ / CUDA)*
+- [**PolyStrata**](https://github.com/Inex0rablePwz/PolyStrata) — локальный запуск крупных ИИ-моделей на ПК. *(C++ / CUDA, форк)*
 
-**В разработке / In development** *(приватные)*
+---
 
-- **SalesLLM** — маркетплейс готовых AI-решений.
-- **RntStudio** — десктопная IDE на Electron/React с ИИ-агентом.
-- **SplitVPN · Proxy-Finder · VLESS-Converter** — сетевые утилиты и VPN-шлюзы.
+## 🎯 Направления / Focus areas
+
+| Область / Area | Что делаю / What I do |
+|---|---|
+| **AI & LLM** | инструменты вокруг языковых моделей, локальный запуск, ИИ-агенты |
+| **Desktop** | Electron / React приложения, нативные интеграции |
+| **Networking** | VPN-шлюзы, прокси, сетевые утилиты |
+| **Linux & Systems** | демоны, hardware-мониторинг, systemd, USB HID |
 
 ---
 
