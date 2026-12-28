@@ -10,9 +10,9 @@
 
 ## 👋 О себе / About me
 
-**RU.** Инженер-разработчик. Строю инструменты вокруг больших языковых моделей, десктоп-приложения и сетевые утилиты. Ценю автоматизацию, работу на низком уровне и решения, которые быстры и не требуют лишних зависимостей.
+**RU.** Инженер-разработчик. Создаю инструменты для работы с большими языковыми моделями, настольные приложения и сетевые утилиты. Ценю автоматизацию, низкоуровневую работу и быстрые решения без лишних зависимостей.
 
-**EN.** Software engineer. I build tooling around large language models, desktop applications, and networking utilities. I value automation, low-level work, and solutions that are fast and dependency-light.
+**EN.** Software engineer. I build tools for working with large language models, desktop applications, and networking utilities. I value automation, low-level work, and fast solutions without unnecessary dependencies.
 
 ---
 
@@ -43,7 +43,7 @@
 
 | Область / Area | Что делаю / What I do |
 |---|---|
-| **AI & LLM** | инструменты вокруг языковых моделей, локальный запуск, ИИ-агенты |
+| **AI & LLM** | инструменты для работы с языковыми моделями, локальный запуск, ИИ-агенты |
 | **Desktop** | Electron / React приложения, нативные интеграции |
 | **Networking** | VPN-шлюзы, прокси, сетевые утилиты |
 | **Linux & Systems** | демоны, hardware-мониторинг, systemd, USB HID |
