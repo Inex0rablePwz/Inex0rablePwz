@@ -1,6 +1,6 @@
 <div align="center">
 
-![Inexorable0x0 — AI tooling · systems software · networking](assets/banner.svg)
+![Inexorable0x0 — LLM tooling · desktop apps · networking](assets/banner.svg)
 
 [![Telegram](https://img.shields.io/badge/Telegram-%40Inexorable__0x0-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Inexorable_0x0)
 
