@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Inexorable0x0 — AI tooling, systems software, networking">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#131c2e"/>
+    </linearGradient>
+    <radialGradient id="pglow" cx="0.82" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .pk{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .plabel{font-size:15px;font-weight:700;letter-spacing:3px;fill:#38bdf8}
+      .ptitle{font-size:62px;font-weight:800;fill:#f1f5f9}
+      .psub{font-size:21px;fill:#94a3b8}
+      .ppill{font-size:14px;font-weight:600;fill:#cbd5e1}
+      .pm{font-family:'Courier New',monospace;font-size:14.5px}
+      .prompt{fill:#64748b}
+      .cmd{fill:#cbd5e1}
+      .out{fill:#f1f5f9;font-weight:700}
+      .stack{fill:#38bdf8}
+    </style>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#pbg)"/>
+  <rect width="1200" height="280" fill="url(#pglow)"/>
+
+  <!-- Left: identity -->
+  <text class="pk plabel" x="64" y="78">AI · SYSTEMS · NETWORKING</text>
+  <text class="pk ptitle" x="62" y="150">Inexorable0x0</text>
+  <text class="pk psub" x="64" y="192">AI tooling · systems software · networking</text>
+
+  <rect x="64" y="216" width="96" height="34" rx="17" fill="#16243a" stroke="#1e3a5f"/>
+  <text class="pk ppill" x="112" y="238" text-anchor="middle">AI / LLM</text>
+  <rect x="168" y="216" width="104" height="34" rx="17" fill="#16243a" stroke="#1e3a5f"/>
+  <text class="pk ppill" x="220" y="238" text-anchor="middle">Systems</text>
+  <rect x="280" y="216" width="124" height="34" rx="17" fill="#16243a" stroke="#1e3a5f"/>
+  <text class="pk ppill" x="342" y="238" text-anchor="middle">Networking</text>
+  <rect x="412" y="216" width="96" height="34" rx="17" fill="#16243a" stroke="#1e3a5f"/>
+  <text class="pk ppill" x="460" y="238" text-anchor="middle">Linux</text>
+
+  <!-- Right: terminal card -->
+  <rect x="760" y="40" width="380" height="200" rx="16" fill="#050a12" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="786" cy="66" r="6" fill="#ef4444"/>
+  <circle cx="808" cy="66" r="6" fill="#f59e0b"/>
+  <circle cx="830" cy="66" r="6" fill="#22c55e"/>
+  <line x1="776" y1="86" x2="1124" y2="86" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text class="pm" x="784" y="114"><tspan class="prompt">$ </tspan><tspan class="cmd">whoami</tspan></text>
+  <text class="pm out" x="784" y="140">inexorable0x0</text>
+  <text class="pm" x="784" y="172"><tspan class="prompt">$ </tspan><tspan class="cmd">stack --current</tspan></text>
+  <text class="pm stack" x="784" y="198">typescript · python · c++</text>
+  <text class="pm stack" x="784" y="222">electron · linux · cuda</text>
+</svg>
