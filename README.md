@@ -1,9 +1,6 @@
 <div align="center">
 
-# Inexorable0x0
-
-### AI-инструменты · системный софт · сетевые решения
-### AI tooling · systems software · networking
+![Inexorable0x0 — AI tooling · systems software · networking](assets/banner.svg)
 
 [![Telegram](https://img.shields.io/badge/Telegram-%40Inexorable__0x0-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Inexorable_0x0)
 
@@ -56,8 +53,6 @@
 ## 📊 Статистика / Stats
 
 <div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Inex0rablePwz&show_icons=true&hide_border=true&include_all_commits=true)
 
 ![Streak stats](https://github-readme-streak-stats.herokuapp.com/?user=Inex0rablePwz&hide_border=true)
 
