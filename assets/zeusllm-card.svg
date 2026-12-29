@@ -55,7 +55,7 @@
     <circle cx="120" cy="34" r="4" fill="#22c55e"/>
   </g>
 
-  <text class="sans kicker" x="256" y="78">CUDA INFERENCE ENGINE · SM_86 · AUTHORED C++20</text>
+  <text class="sans kicker" x="256" y="78">CUDA INFERENCE ENGINE · SM_86 · C++20 / CUDA</text>
   <text class="sans title" x="252" y="158">ZeusLLM</text>
   <text class="sans sub" x="256" y="194">Qwen4-35B-A3B · 1M context · q8 KV streaming · DFlash2</text>
 

@@ -16,7 +16,7 @@
 
 ---
 
-## ⚡ ZeusLLM — авторский CUDA-движок инференса
+## ⚡ ZeusLLM — CUDA-движок инференса
 
 <div align="center">
   <a href="https://github.com/Inex0rablePwz/zeusllm">
@@ -24,9 +24,9 @@
   </a>
 </div>
 
-**RU.** Авторский движок инференса Qwen4-35B-A3B на одной RTX 3090 24 ГБ (CUDA sm_86, C++20): полный контекст **1 048 576 токенов** через q8 KV и KV streaming, спекулятивный декод **DFlash2 (~300 tok/s)**, собственные GGUF-ридер, BPE-токенизатор и CUDA-ядра. Архитектура, замеры и протокол тестов — в репозитории.
+**RU.** Движок инференса Qwen4-35B-A3B на одной RTX 3090 24 ГБ (CUDA sm_86, C++20): полный контекст **1 048 576 токенов** через q8 KV и KV streaming, спекулятивный декод **DFlash2 (~300 tok/s)**, GGUF-ридер, BPE-токенизатор и CUDA-ядра. Архитектура, замеры и протокол тестов — в репозитории.
 
-**EN.** Author-built CUDA inference engine for Qwen4-35B-A3B on a single RTX 3090 24 GB (sm_86, C++20): full **1M context** via q8 KV streaming, **DFlash2 speculative decoding (~300 tok/s)**, custom GGUF reader, BPE tokenizer and CUDA kernels.
+**EN.** CUDA inference engine for Qwen4-35B-A3B on a single RTX 3090 24 GB (sm_86, C++20): full **1M context** via q8 KV streaming, **DFlash2 speculative decoding (~300 tok/s)**, GGUF reader, BPE tokenizer and CUDA kernels.
 
 <p align="center">
   <a href="https://github.com/Inex0rablePwz/zeusllm"><img src="https://img.shields.io/badge/Repository-zeusllm-38bdf8?style=for-the-badge&logo=github&logoColor=white" alt="Repository"></a>
@@ -71,7 +71,7 @@
 - [**baidi240-lcd-linux**](https://github.com/Inex0rablePwz/baidi240-lcd-linux) — Linux-демон для LCD-экрана СЖО: живая температура CPU, USB-HID, systemd. *(Python)*
 
 **AI Runtime**
-- [**zeusllm**](https://github.com/Inex0rablePwz/zeusllm) — авторский CUDA-движок инференса Qwen4-35B-A3B (sm_86): контекст 1M (q8 KV streaming), DFlash2 спекулятивный декод (~300 tok/s), собственные GGUF-ридер, BPE-токенизатор и CUDA-ядра. *(C++20 / CUDA)*
+- [**zeusllm**](https://github.com/Inex0rablePwz/zeusllm) — CUDA-движок инференса Qwen4-35B-A3B (sm_86): контекст 1M (q8 KV streaming), DFlash2 спекулятивный декод (~300 tok/s), GGUF-ридер, BPE-токенизатор и CUDA-ядра. *(C++20 / CUDA)*
 
 ---
 
