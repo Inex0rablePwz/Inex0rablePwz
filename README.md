@@ -16,6 +16,27 @@
 
 ---
 
+## ⚡ ZeusLLM — авторский CUDA-движок инференса
+
+<div align="center">
+  <a href="https://github.com/Inex0rablePwz/zeusllm">
+    <img src="assets/zeusllm-card.svg" alt="ZeusLLM — Qwen4-35B-A3B CUDA inference engine" width="100%">
+  </a>
+</div>
+
+**RU.** Авторский движок инференса Qwen4-35B-A3B на одной RTX 3090 24 ГБ (CUDA sm_86, C++20): полный контекст **1 048 576 токенов** через q8 KV и KV streaming, спекулятивный декод **DFlash2 (~300 tok/s)**, собственные GGUF-ридер, BPE-токенизатор и CUDA-ядра. Архитектура, замеры и протокол тестов — в репозитории.
+
+**EN.** Author-built CUDA inference engine for Qwen4-35B-A3B on a single RTX 3090 24 GB (sm_86, C++20): full **1M context** via q8 KV streaming, **DFlash2 speculative decoding (~300 tok/s)**, custom GGUF reader, BPE tokenizer and CUDA kernels.
+
+<p align="center">
+  <a href="https://github.com/Inex0rablePwz/zeusllm"><img src="https://img.shields.io/badge/Repository-zeusllm-38bdf8?style=for-the-badge&logo=github&logoColor=white" alt="Repository"></a>
+  <a href="https://github.com/Inex0rablePwz/zeusllm/blob/master/docs/ARCHITECTURE.md"><img src="https://img.shields.io/badge/Architecture-docs-8b5cf6?style=for-the-badge" alt="Architecture"></a>
+  <a href="https://github.com/Inex0rablePwz/zeusllm/blob/master/docs/BENCHMARKS.md"><img src="https://img.shields.io/badge/Benchmarks-docs-22c55e?style=for-the-badge" alt="Benchmarks"></a>
+  <a href="https://github.com/Inex0rablePwz/zeusllm/blob/master/docs/TESTS.md"><img src="https://img.shields.io/badge/Tests-docs-f59e0b?style=for-the-badge" alt="Tests"></a>
+</p>
+
+---
+
 ## 🛠 Технологический стек / Tech stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -50,7 +71,7 @@
 - [**baidi240-lcd-linux**](https://github.com/Inex0rablePwz/baidi240-lcd-linux) — Linux-демон для LCD-экрана СЖО: живая температура CPU, USB-HID, systemd. *(Python)*
 
 **AI Runtime**
-- [**PolyStrata**](https://github.com/Inex0rablePwz/PolyStrata) — локальный запуск крупных ИИ-моделей на ПК. *(C++ / CUDA, форк)*
+- [**zeusllm**](https://github.com/Inex0rablePwz/zeusllm) — авторский CUDA-движок инференса Qwen4-35B-A3B (sm_86): контекст 1M (q8 KV streaming), DFlash2 спекулятивный декод (~300 tok/s), собственные GGUF-ридер, BPE-токенизатор и CUDA-ядра. *(C++20 / CUDA)*
 
 ---
 
